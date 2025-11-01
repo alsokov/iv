@@ -1,0 +1,35 @@
+/* === RESPONSIVE.CSS === */
+
+/* Telas pequenas (celulares) */
+@media (max-width: 480px) {
+  main {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .container {
+    padding: var(--space-2);
+  }
+  h1 {
+    font-size: var(--font-size-lg);
+  }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  main {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+/* Laptops */
+@media (min-width: 769px) and (max-width: 1024px) {
+  main {
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+/* Desktops grandes */
+@media (min-width: 1025px) {
+  main {
+    grid-template-columns: repeat(12, 1fr);
+  }
+}

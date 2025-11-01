@@ -1,0 +1,36 @@
+/* === LAYOUT.CSS === */
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--color-light);
+  color: var(--color-dark);
+}
+
+header, footer {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--space-2);
+  text-align: center;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+/* Exemplo de container centralizado */
+.container {
+  grid-column: span 12;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Flexbox genérico */
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
